@@ -1,0 +1,388 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sloww\\Desktop\\NewTech\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08141362-F7BC-439A-AAE8-3DE345B5B75F}|TestNewTech\\TestNewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\testnewtech\\newtechtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08141362-F7BC-439A-AAE8-3DE345B5B75F}|TestNewTech\\TestNewTech.csproj|solutionrelative:testnewtech\\newtechtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\newtech\\productitemui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\productitemui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|C:\\Users\\Sloww\\Desktop\\NewTech\\newtech\\productitemui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\productitemui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\newtech\\productform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\productform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|C:\\Users\\Sloww\\Desktop\\NewTech\\newtech\\productform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\productform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\newtech\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|C:\\Users\\Sloww\\Desktop\\NewTech\\newtech\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\newtech\\authform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\authform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|C:\\Users\\Sloww\\Desktop\\NewTech\\newtech\\authform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\authform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\newtech\\tableentity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\tableentity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\newtech\\tableentity\\tableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\tableentity\\tableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\newtech\\formsutil\\pooledform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\formsutil\\pooledform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\newtech\\formsutil\\formspool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\formsutil\\formspool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\newtech\\captchautil\\captcha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\captchautil\\captcha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\newtech\\bd\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\bd\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\newtech\\authevents\\eventextendedhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\authevents\\eventextendedhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\newtech\\authevents\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\authevents\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\newtech\\bd\\data.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\bd\\data.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08141362-F7BC-439A-AAE8-3DE345B5B75F}|TestNewTech\\TestNewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\testnewtech\\testnewtech.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{08141362-F7BC-439A-AAE8-3DE345B5B75F}|TestNewTech\\TestNewTech.csproj|solutionrelative:testnewtech\\testnewtech.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\newtech\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\newtech\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|c:\\users\\sloww\\desktop\\newtech\\newtech\\authform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{596BCB87-A952-4E09-B936-594E41CC8971}|NewTech\\NewTech.csproj|solutionrelative:newtech\\authform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductItemUI.cs",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\ProductItemUI.cs",
+              "RelativeDocumentMoniker": "NewTech\\ProductItemUI.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\ProductItemUI.cs",
+              "RelativeToolTip": "NewTech\\ProductItemUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T11:16:55.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthForm.cs",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\AuthForm.cs",
+              "RelativeDocumentMoniker": "NewTech\\AuthForm.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\AuthForm.cs",
+              "RelativeToolTip": "NewTech\\AuthForm.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAIwG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:47:09.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\MainForm.cs",
+              "RelativeDocumentMoniker": "NewTech\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "NewTech\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T08:07:22.901Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\MainForm.cs",
+              "RelativeDocumentMoniker": "NewTech\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\MainForm.cs",
+              "RelativeToolTip": "NewTech\\MainForm.cs",
+              "ViewState": "AgIAAPoBAAAAAAAAAAAcwAwCAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T10:33:49.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\ProductForm.cs",
+              "RelativeDocumentMoniker": "NewTech\\ProductForm.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\ProductForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "NewTech\\ProductForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:34:23.06Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductForm.cs",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\ProductForm.cs",
+              "RelativeDocumentMoniker": "NewTech\\ProductForm.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\ProductForm.cs",
+              "RelativeToolTip": "NewTech\\ProductForm.cs",
+              "ViewState": "AgIAAMgAAAAAAAAAAAAmwOEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T13:42:57.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NewTechTest.cs",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\TestNewTech\\NewTechTest.cs",
+              "RelativeDocumentMoniker": "TestNewTech\\NewTechTest.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\TestNewTech\\NewTechTest.cs",
+              "RelativeToolTip": "TestNewTech\\NewTechTest.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAIwEUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:24:15.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\AuthForm.cs",
+              "RelativeDocumentMoniker": "NewTech\\AuthForm.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\AuthForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "NewTech\\AuthForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:33:52.012Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductItemUI.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\ProductItemUI.cs",
+              "RelativeDocumentMoniker": "NewTech\\ProductItemUI.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\ProductItemUI.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "NewTech\\ProductItemUI.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T06:52:01.296Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\TableEntity\\User.cs",
+              "RelativeDocumentMoniker": "NewTech\\TableEntity\\User.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\TableEntity\\User.cs",
+              "RelativeToolTip": "NewTech\\TableEntity\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:30:18.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TableEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\TableEntity\\TableEntity.cs",
+              "RelativeDocumentMoniker": "NewTech\\TableEntity\\TableEntity.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\TableEntity\\TableEntity.cs",
+              "RelativeToolTip": "NewTech\\TableEntity\\TableEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T06:28:13.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PooledForm.cs",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\FormsUtil\\PooledForm.cs",
+              "RelativeDocumentMoniker": "NewTech\\FormsUtil\\PooledForm.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\FormsUtil\\PooledForm.cs",
+              "RelativeToolTip": "NewTech\\FormsUtil\\PooledForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T11:10:39.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormsPool.cs",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\FormsUtil\\FormsPool.cs",
+              "RelativeDocumentMoniker": "NewTech\\FormsUtil\\FormsPool.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\FormsUtil\\FormsPool.cs",
+              "RelativeToolTip": "NewTech\\FormsUtil\\FormsPool.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAcwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T10:46:38.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Captcha.cs",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\CaptchaUtil\\Captcha.cs",
+              "RelativeDocumentMoniker": "NewTech\\CaptchaUtil\\Captcha.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\CaptchaUtil\\Captcha.cs",
+              "RelativeToolTip": "NewTech\\CaptchaUtil\\Captcha.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAcwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T07:51:09.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DataBase.cs",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\BD\\DataBase.cs",
+              "RelativeDocumentMoniker": "NewTech\\BD\\DataBase.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\BD\\DataBase.cs",
+              "RelativeToolTip": "NewTech\\BD\\DataBase.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAcwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T10:10:13.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EventExtendedHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\AuthEvents\\EventExtendedHandler.cs",
+              "RelativeDocumentMoniker": "NewTech\\AuthEvents\\EventExtendedHandler.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\AuthEvents\\EventExtendedHandler.cs",
+              "RelativeToolTip": "NewTech\\AuthEvents\\EventExtendedHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T11:07:32.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Auth.cs",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\AuthEvents\\Auth.cs",
+              "RelativeDocumentMoniker": "NewTech\\AuthEvents\\Auth.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\AuthEvents\\Auth.cs",
+              "RelativeToolTip": "NewTech\\AuthEvents\\Auth.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAcwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:33:07.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "data.json",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\BD\\data.json",
+              "RelativeDocumentMoniker": "NewTech\\BD\\data.json",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\BD\\data.json",
+              "RelativeToolTip": "NewTech\\BD\\data.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-23T06:29:24.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\Program.cs",
+              "RelativeDocumentMoniker": "NewTech\\Program.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\Program.cs",
+              "RelativeToolTip": "NewTech\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T11:08:57.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TestNewTech.csproj",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\TestNewTech\\TestNewTech.csproj",
+              "RelativeDocumentMoniker": "TestNewTech\\TestNewTech.csproj",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\TestNewTech\\TestNewTech.csproj",
+              "RelativeToolTip": "TestNewTech\\TestNewTech.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T08:24:14.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "NewTech\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\MainForm.Designer.cs",
+              "RelativeToolTip": "NewTech\\MainForm.Designer.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAADgv/EAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T08:09:11.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuthForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\AuthForm.Designer.cs",
+              "RelativeDocumentMoniker": "NewTech\\AuthForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Sloww\\Desktop\\NewTech\\NewTech\\AuthForm.Designer.cs",
+              "RelativeToolTip": "NewTech\\AuthForm.Designer.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAADgv6QAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T06:29:18.283Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

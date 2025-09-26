@@ -1,0 +1,444 @@
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\.msCoverageSourceRootsMapping_TestNewTech
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\testhost.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\NewTech.deps.json
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\NewTech.runtimeconfig.json
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\NewTech.exe
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\testhost.exe
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.TestPlatform.AdapterUtilities.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\TestNewTech.deps.json
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\TestNewTech.runtimeconfig.json
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\TestNewTech.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\TestNewTech.pdb
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Azure.Core.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Azure.Identity.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.ApplicationInsights.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Testing.Extensions.Telemetry.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Testing.Extensions.TrxReport.Abstractions.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Testing.Extensions.VSTestBridge.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Testing.Platform.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Testing.Platform.MSBuild.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.TestPlatform.CoreUtilities.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.TestPlatform.PlatformAbstractions.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.TestPlatform.CommunicationUtilities.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.TestPlatform.CrossPlatEngine.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.TestPlatform.Utilities.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.VisualStudio.TestPlatform.Common.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\System.ClientModel.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\System.Memory.Data.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.Testing.Extensions.Telemetry.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.Testing.Extensions.Telemetry.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.Testing.Extensions.Telemetry.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.Testing.Extensions.Telemetry.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.Testing.Extensions.Telemetry.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.Testing.Extensions.Telemetry.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.Testing.Extensions.Telemetry.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.Testing.Extensions.Telemetry.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.Testing.Extensions.Telemetry.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Testing.Extensions.Telemetry.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Testing.Extensions.Telemetry.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.Testing.Platform.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.Testing.Platform.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.Testing.Platform.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.Testing.Platform.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.Testing.Platform.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.Testing.Platform.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.Testing.Platform.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.Testing.Platform.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.Testing.Platform.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.Testing.Platform.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.Testing.Platform.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Testing.Platform.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Testing.Platform.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.Testing.Platform.MSBuild.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.Testing.Platform.MSBuild.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.Testing.Platform.MSBuild.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.Testing.Platform.MSBuild.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.Testing.Platform.MSBuild.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.Testing.Platform.MSBuild.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.Testing.Platform.MSBuild.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.Testing.Platform.MSBuild.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.Testing.Platform.MSBuild.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.Testing.Platform.MSBuild.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.Testing.Platform.MSBuild.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Testing.Platform.MSBuild.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Testing.Platform.MSBuild.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\NewTech.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\NewTech.pdb
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewTech.csproj.AssemblyReference.cache
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewTech.GeneratedMSBuildEditorConfig.editorconfig
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewTech.AssemblyInfoInputs.cache
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewTech.AssemblyInfo.cs
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewTech.csproj.CoreCompileInputs.cache
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewT.34E94338.Up2Date
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewTech.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\obj\Debug\net8.0-windows\refint\TestNewTech.dll
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewTech.pdb
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewTech.genruntimeconfig.cache
+H:\УП 15.09.25\4-6l\NewTech\TestNewTech\obj\Debug\net8.0-windows\ref\TestNewTech.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\.msCoverageSourceRootsMapping_TestNewTech
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\testhost.exe
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\testhost.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.TestPlatform.AdapterUtilities.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\NewTech.deps.json
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\NewTech.runtimeconfig.json
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\NewTech.exe
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\TestNewTech.deps.json
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\TestNewTech.runtimeconfig.json
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\TestNewTech.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\TestNewTech.pdb
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.ApplicationInsights.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Testing.Extensions.Telemetry.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Testing.Extensions.TrxReport.Abstractions.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Testing.Extensions.VSTestBridge.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Testing.Platform.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.Testing.Platform.MSBuild.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.TestPlatform.CoreUtilities.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.TestPlatform.PlatformAbstractions.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.TestPlatform.CommunicationUtilities.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.TestPlatform.CrossPlatEngine.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.TestPlatform.Utilities.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.VisualStudio.TestPlatform.Common.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.Testing.Platform.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.Testing.Platform.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.Testing.Platform.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.Testing.Platform.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.Testing.Platform.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.Testing.Platform.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.Testing.Platform.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.Testing.Platform.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.Testing.Platform.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.Testing.Platform.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.Testing.Platform.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Testing.Platform.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Testing.Platform.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.Testing.Platform.MSBuild.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.Testing.Platform.MSBuild.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.Testing.Platform.MSBuild.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.Testing.Platform.MSBuild.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.Testing.Platform.MSBuild.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.Testing.Platform.MSBuild.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.Testing.Platform.MSBuild.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.Testing.Platform.MSBuild.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.Testing.Platform.MSBuild.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.Testing.Platform.MSBuild.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.Testing.Platform.MSBuild.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Testing.Platform.MSBuild.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Testing.Platform.MSBuild.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\cs\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\de\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\es\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\fr\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\it\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ja\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ko\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pl\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\ru\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\tr\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\NewTech.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\NewTech.pdb
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\bin\Debug\net8.0-windows\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewTech.csproj.AssemblyReference.cache
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewTech.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewTech.AssemblyInfoInputs.cache
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewTech.AssemblyInfo.cs
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewTech.csproj.CoreCompileInputs.cache
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewT.34E94338.Up2Date
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewTech.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\obj\Debug\net8.0-windows\refint\TestNewTech.dll
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewTech.pdb
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\obj\Debug\net8.0-windows\TestNewTech.genruntimeconfig.cache
+C:\Users\Sloww\Desktop\NewTech\TestNewTech\obj\Debug\net8.0-windows\ref\TestNewTech.dll

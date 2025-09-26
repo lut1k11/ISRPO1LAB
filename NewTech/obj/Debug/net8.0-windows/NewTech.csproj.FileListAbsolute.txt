@@ -1,0 +1,407 @@
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.exe
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.deps.json
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.runtimeconfig.json
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.pdb
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AuthForm.resources
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.Form1.resources
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.GenerateResource.cache
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AssemblyInfoInputs.cache
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AssemblyInfo.cs
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.CoreCompileInputs.cache
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\obj\Debug\net8.0-windows\refint\NewTech.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.pdb
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.genruntimeconfig.cache
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\obj\Debug\net8.0-windows\ref\NewTech.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.AssemblyReference.cache
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.Up2Date
+C:\Users\222909073091-3\source\repos\NewTech\NewTech\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.exe
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.deps.json
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.runtimeconfig.json
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.pdb
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Azure.Core.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Azure.Identity.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.ClientModel.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.Memory.Data.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.AssemblyReference.cache
+H:\УП 15.09.25\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AuthForm.resources
+H:\УП 15.09.25\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.MainForm.resources
+H:\УП 15.09.25\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.GenerateResource.cache
+H:\УП 15.09.25\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.GeneratedMSBuildEditorConfig.editorconfig
+H:\УП 15.09.25\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AssemblyInfoInputs.cache
+H:\УП 15.09.25\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AssemblyInfo.cs
+H:\УП 15.09.25\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.CoreCompileInputs.cache
+H:\УП 15.09.25\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.Up2Date
+H:\УП 15.09.25\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\obj\Debug\net8.0-windows\refint\NewTech.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.pdb
+H:\УП 15.09.25\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.genruntimeconfig.cache
+H:\УП 15.09.25\4l\NewTech\NewTech\obj\Debug\net8.0-windows\ref\NewTech.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.ProductItemUI.resources
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.exe
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.deps.json
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.runtimeconfig.json
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.pdb
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.AssemblyReference.cache
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AuthForm.resources
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.MainForm.resources
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.ProductItemUI.resources
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.GenerateResource.cache
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AssemblyInfoInputs.cache
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AssemblyInfo.cs
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.CoreCompileInputs.cache
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.Up2Date
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\refint\NewTech.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.pdb
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.genruntimeconfig.cache
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\ref\NewTech.dll
+C:\Users\Sloww\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.ProductForm.resources
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.exe
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.deps.json
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.runtimeconfig.json
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.pdb
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.AssemblyReference.cache
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AuthForm.resources
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.MainForm.resources
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.ProductForm.resources
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.ProductItemUI.resources
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.GenerateResource.cache
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AssemblyInfoInputs.cache
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AssemblyInfo.cs
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.CoreCompileInputs.cache
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.Up2Date
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\refint\NewTech.dll
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.pdb
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.genruntimeconfig.cache
+C:\Users\222909073091-3\Desktop\4l\NewTech\NewTech\obj\Debug\net8.0-windows\ref\NewTech.dll
+H:\УП 15.09.25\4l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.ProductForm.resources
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.exe
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.deps.json
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.runtimeconfig.json
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.pdb
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Azure.Core.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Azure.Identity.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\System.ClientModel.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\System.Memory.Data.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.AssemblyReference.cache
+H:\УП 15.09.25\4-6l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AuthForm.resources
+H:\УП 15.09.25\4-6l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.MainForm.resources
+H:\УП 15.09.25\4-6l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.ProductForm.resources
+H:\УП 15.09.25\4-6l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.ProductItemUI.resources
+H:\УП 15.09.25\4-6l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.GenerateResource.cache
+H:\УП 15.09.25\4-6l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.GeneratedMSBuildEditorConfig.editorconfig
+H:\УП 15.09.25\4-6l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AssemblyInfoInputs.cache
+H:\УП 15.09.25\4-6l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AssemblyInfo.cs
+H:\УП 15.09.25\4-6l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.CoreCompileInputs.cache
+H:\УП 15.09.25\4-6l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.Up2Date
+H:\УП 15.09.25\4-6l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\obj\Debug\net8.0-windows\refint\NewTech.dll
+H:\УП 15.09.25\4-6l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.pdb
+H:\УП 15.09.25\4-6l\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.genruntimeconfig.cache
+H:\УП 15.09.25\4-6l\NewTech\NewTech\obj\Debug\net8.0-windows\ref\NewTech.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.exe
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.deps.json
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.runtimeconfig.json
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\NewTech.pdb
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.AssemblyReference.cache
+C:\Users\Sloww\Desktop\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AuthForm.resources
+C:\Users\Sloww\Desktop\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.MainForm.resources
+C:\Users\Sloww\Desktop\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.ProductForm.resources
+C:\Users\Sloww\Desktop\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.ProductItemUI.resources
+C:\Users\Sloww\Desktop\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.GenerateResource.cache
+C:\Users\Sloww\Desktop\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sloww\Desktop\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AssemblyInfoInputs.cache
+C:\Users\Sloww\Desktop\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.AssemblyInfo.cs
+C:\Users\Sloww\Desktop\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.CoreCompileInputs.cache
+C:\Users\Sloww\Desktop\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.csproj.Up2Date
+C:\Users\Sloww\Desktop\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\obj\Debug\net8.0-windows\refint\NewTech.dll
+C:\Users\Sloww\Desktop\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.pdb
+C:\Users\Sloww\Desktop\NewTech\NewTech\obj\Debug\net8.0-windows\NewTech.genruntimeconfig.cache
+C:\Users\Sloww\Desktop\NewTech\NewTech\obj\Debug\net8.0-windows\ref\NewTech.dll

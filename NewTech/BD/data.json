@@ -1,0 +1,3 @@
+﻿{
+  "ConnectionString": "Data Source=localhost;Initial Catalog=UPBDDemoEx;Integrated Security=True; TrustServerCertificate=True;"
+}
