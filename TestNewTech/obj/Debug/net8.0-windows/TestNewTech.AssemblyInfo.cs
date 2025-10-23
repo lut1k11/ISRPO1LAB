@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TestNewTech")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5eff91575a14ddfcc13917e679007467fb6aafa4")]
 [assembly: System.Reflection.AssemblyProductAttribute("TestNewTech")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TestNewTech")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
